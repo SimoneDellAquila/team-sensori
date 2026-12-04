@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guida di installazione
+    url: https://github.com/utente-discente/team-sensori/blob/main/docs/installazione.md
+    about: Prima di aprire una segnalazione, controlla i requisiti
