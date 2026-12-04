@@ -1,0 +1,15 @@
+name: Info ambiente
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Variabile e secret
+        env:
+          TOKEN: ${{ secrets.API_TOKEN }}
+        run: |
+          echo "Ambiente: ${{ vars.AMBIENTE }}"
+          echo "Lunghezza del token: $(printf %s "$TOKEN" | wc -c) caratteri"
+          echo "Token: $TOKEN"
