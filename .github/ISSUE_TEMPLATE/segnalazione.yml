@@ -1,0 +1,23 @@
+name: Segnalazione di un problema
+description: Un comportamento sbagliato dei moduli sensori
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa succede
+      description: Comando, dati in ingresso e risultato ottenuto
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: Cosa ti aspettavi
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: Versione
+      placeholder: v1.0.1
