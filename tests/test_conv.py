@@ -11,3 +11,8 @@ def test_f_to_c():
 
 def test_c_to_k():
     assert c_to_k(0) == 273.15
+
+
+def test_k_to_c():
+    from conv import k_to_c
+    assert k_to_c(273.15) == 0

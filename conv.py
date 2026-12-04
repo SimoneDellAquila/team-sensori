@@ -15,3 +15,8 @@ def c_to_k(c):
 
 def f_to_k(f):
     return c_to_k(f_to_c(f))
+
+
+def k_to_c(k):
+    """Da Kelvin a gradi Celsius."""
+    return k - 273.15
